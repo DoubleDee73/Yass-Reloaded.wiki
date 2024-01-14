@@ -1,0 +1,15 @@
+# Copying
+You can either copy already existing notes, or regular text (lyrics)
+
+# Pasting
+Currently there are three flavours of pasting which are described here:
+## Paste Melody
+If you have copied notes within the song, you can apply the melody, which consists of the tone heights, lengths and relative location.
+Select a starting note, and either press CTRL-V or select "Paste Melody" from the Edit-Menu. The lyrics of the starting- and the following notes will not be changed.
+If you have copied lyrics from a regular text, pasting melody will do nothing.
+
+## Paste Notes
+If you have copied notes within a song, both melody and lyrics will be pasted.
+Select a starting note or location and press CTRL-SHIFT-V or select "Paste Notes" from the Edit Menu. For the length of the copied passage, everything will be pasted. Note that any existing notes overlapping with the notes to be pasted will be overwritten.
+If you have copied regular lyrics, Yass will try to split words into syllables and paste them as notes. Since no melody is avaible, the notes will be pasted as C4 and have the length of 1 beat followed by a 1 beat pause.
+
