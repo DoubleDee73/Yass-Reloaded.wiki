@@ -8,6 +8,8 @@ If you have copied notes within the song, you can apply the melody, which consis
 Select a starting note, and either press CTRL-V or select "Paste Melody" from the Edit-Menu. The lyrics of the starting- and the following notes will not be changed.
 If you have copied lyrics from a regular text, pasting melody will do nothing.
 
+![Paste_Melody](https://github.com/DoubleDee73/Yass/assets/26616916/b39cca06-51d8-45e3-9322-0cb68e1756d6)
+
 ## Paste Notes
 If you have copied notes within a song, both melody and lyrics will be pasted.
 Select a starting note or location and press CTRL-SHIFT-V or select "Paste Notes" from the Edit Menu. For the length of the copied passage, everything will be pasted. Note that any existing notes overlapping with the notes to be pasted will be overwritten.
