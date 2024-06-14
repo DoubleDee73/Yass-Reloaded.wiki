@@ -6,7 +6,6 @@ Currently there are three flavours of pasting which are described here:
 ## Paste Melody
 If you have copied notes within the song, you can apply the melody, which consists of the tone heights, lengths and relative location.
 Select a starting note, and either press CTRL-V or select "Paste Melody" from the Edit-Menu. The lyrics of the starting- and the following notes will not be changed.
-If you have copied lyrics from a regular text, pasting melody will do nothing.
 
 ![Paste_Melody](https://github.com/DoubleDee73/Yass/assets/26616916/b39cca06-51d8-45e3-9322-0cb68e1756d6)
 
