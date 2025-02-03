@@ -11,5 +11,5 @@ While editing or creating a song, you may come across a word, that is not yet in
 
 ## Notes
 - If you highlight more than one word, that only the first word will be highlighted
-- Notes, that start with a tilde (~) will be concatenated into the previous syllable part
-  Example: When highlighting the notes "high", "ligh" and "~t", the second and the third note will be concatenated. The word will then be added as "high•light"
+- Notes, that start with a tilde (~) will be concatenated with the previous syllable part. 
+  Example: When highlighting the notes "high", "ligh" and "~t", the second and the third note will be concatenated. The word will then be added as "high•light". Notes, that only consist of tildes will be ignored.
