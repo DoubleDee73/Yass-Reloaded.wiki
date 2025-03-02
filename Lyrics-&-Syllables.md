@@ -1,4 +1,11 @@
 # Splitting Words into Syllables
+Creating songs not only involves placing note heights and lengths. It also involves editing lyrics. Usually, when tapping a song (= the process of assigning words and syllables to a certain time within the song), whichever tool you are using has pre-split the words into syllables (or you may have even done that yourself). Sometimes, you may have missed to split a word, and therefore need to split it when finetuning.
+
+## Splitting Notes
+You can split notes, by hovering the mouse pointer over the note:
+<img width="501" alt="image" src="https://github.com/user-attachments/assets/405db105-2eab-4956-b9f2-7e3d0180c15b" />
+
+
 ## TeX-Hyphenator
 Yass Reloaded comes with a built-in hyphenator, that can split words into syllables. Currently this works in English, Spanish, French, German, Italian, Portuguese, Polish and Swedish. If you're language is missing, you can request it via the GitHub issues
 
