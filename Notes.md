@@ -1,6 +1,7 @@
 # Note Length
 ## Modifying
 In- or decrease the length of a note, by clicking and holding either the left or the right border of a note and drag the mouse horizontally to modify the length
+
 <img width="450" alt="image" src="https://github.com/user-attachments/assets/5a52b3a9-e727-443c-a316-8b9a3c74822b">
 
 Alternatively, you can hold the <kbd>ALT</kbd>-Key and <kbd>Cursor Left</kbd> or <kbd>Cursor Right</kbd> key to modify note length
@@ -30,8 +31,8 @@ You can add the key by clicking on the musical key icon and selecting the key. U
 
 <img width="198" alt="image" src="https://github.com/user-attachments/assets/84b33bfb-36fd-4048-a4d3-b91da4e15fef" />
 
-Alternatively, you can let a third party program (e. g. "Virtual DJ") analyze the songs for their musical key, which usually will be written into the MP3 header of the song (for MP3s, this is the INITIALKEY-Tag). When you then open the song in Yass notes, that do not belong in a specific musical key, will be highlighted with an orange border.
+Alternatively, you can let a third party program (e. g. "Virtual DJ") analyze the songs for their musical key, which usually will be written into the MP3 header of the song (for MP3s, this is the INITIALKEY-Tag). When you then open the song in Yass, notes that do not belong in a specific musical key, will be highlighted with an orange border.
 
-![image](https://github.com/user-attachments/assets/c26d925a-3be7-426e-80a3-71ce55190cb5)
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/c26d925a-3be7-426e-80a3-71ce55190cb5">
 
 
