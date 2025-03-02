@@ -35,4 +35,6 @@ Alternatively, you can let a third party program (e. g. "Virtual DJ") analyze th
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/c26d925a-3be7-426e-80a3-71ce55190cb5">
 
+### Note
+Just because a note does not fit the given musical key does NOT mean, that the note itself is wrong. The musical keys refer to diatonic scales, which are used in most western music. Songs may be in totally different scales, they can have key changes, or vocalist may simply chose to sing something "out-of-key". The highlighting of notes, that do not belong to a musical key, is just a hint.
 
