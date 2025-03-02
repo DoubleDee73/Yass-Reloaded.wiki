@@ -10,7 +10,7 @@ Alternatively, you can hold the <kbd>ALT</kbd>-Key and <kbd>Cursor Left</kbd> or
 To verify the starting point of the note, select Play → "Play Before", or press <kbd>B</kbd>. Yass will then play a bit of audio prior up until just before the note. If you can hear the artist singing this note, then you should move the left side of the note a bit further left. If you cannot hear the artist singing that note, you can move the left side of the note one unit to the right and "Play Before" again. If you can hear the artist then, it means that your note was perfect, and you can move back the left side of the note to where it was before
 - Likewise, you can Play → "Play Next", or press <kbd>N</kbd>. This will play the audio right after the end of the note. If you can hear the artist singing that note, increase the length. Rinse and repeat until you cannot hear the singer anymore
 
-## TIps
+## Tips
 - Some consonants do not have a pitch (for example "S" or "F"). Try to exclude these vowels from your mapping.
 - For artistic reasons, the voice may have echo or chorus. try to detect, where the singing ends and the effect begins. If in doubt, make the note a bit shorter.
 
@@ -19,8 +19,8 @@ To verify the starting point of the note, select Play → "Play Before", or pres
 In- or decrease the height of a note, by clicking and holding the middle of a note and drag the mouse vertically to modify the height.
 
 Alternatively, you can hold the <kbd>CTRL</kbd>-Key and <kbd>Cursor Up</kbd> or <kbd>Cursor Down</kbd> key to modify note height by one halftone.
-If you hold <kbd>CTRL</kbd><kbd>SHIFT</kbd and <kbd>Cursor Up</kbd> or <kbd>Cursor Down</kbd>, the note height  will be changed by an octave
-If you hold <kbd>CTRL</kbd><kbd>ALT</kbd and <kbd>Cursor Up</kbd> or <kbd>Cursor Down</kbd>, the note height  will be changed by one halftone. Additionally, the tone will be played. If you combine this keyboard shortcut with the <kbd>Shift</kbd> key, the note height will be changed by an octave in addition to playing back the new tone.
+If you hold <kbd>CTRL</kbd><kbd>SHIFT</kbd> and <kbd>Cursor Up</kbd> or <kbd>Cursor Down</kbd>, the note height  will be changed by an octave
+If you hold <kbd>CTRL</kbd><kbd>ALT</kbd> and <kbd>Cursor Up</kbd> or <kbd>Cursor Down</kbd>, the note height  will be changed by one halftone. Additionally, the tone will be played. If you combine this keyboard shortcut with the <kbd>Shift</kbd> key, the note height will be changed by an octave in addition to playing back the new tone.
 
 # Musical Key
 ## Adding/Reading the key
