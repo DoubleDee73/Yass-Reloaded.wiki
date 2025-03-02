@@ -1,7 +1,7 @@
 # Note Length
 ## Modifying
 In- or decrease the length of a note, by clicking and holding either the left or the right border of a note and drag the mouse horizontally to modify the length
-![note length](https://github.com/user-attachments/assets/5a52b3a9-e727-443c-a316-8b9a3c74822b)
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/5a52b3a9-e727-443c-a316-8b9a3c74822b">
 
 Alternatively, you can hold the <kbd>ALT</kbd>-Key and <kbd>Cursor Left</kbd> or <kbd>Cursor Right</kbd> key to modify note length
 
@@ -18,15 +18,17 @@ To verify the starting point of the note, select Play → "Play Before", or pres
 ## Modifying
 In- or decrease the height of a note, by clicking and holding the middle of a note and drag the mouse vertically to modify the height.
 
-Alternatively, you can hold the <kbd>CTRL</kbd>-Key and <kbd>Cursor Up</kbd> or <kbd>Cursor Down</kbd> key to modify note height by one halftone.
-If you hold <kbd>CTRL</kbd><kbd>SHIFT</kbd> and <kbd>Cursor Up</kbd> or <kbd>Cursor Down</kbd>, the note height  will be changed by an octave
-If you hold <kbd>CTRL</kbd><kbd>ALT</kbd> and <kbd>Cursor Up</kbd> or <kbd>Cursor Down</kbd>, the note height  will be changed by one halftone. Additionally, the tone will be played. If you combine this keyboard shortcut with the <kbd>Shift</kbd> key, the note height will be changed by an octave in addition to playing back the new tone.
+Alternatively, you can use the keyboard:
+- <kbd>CTRL</kbd> <kbd>Cursor Up</kbd> / <kbd>Cursor Down</kbd>: Modify note height by one halftone.
+- <kbd>CTRL</kbd> <kbd>SHIFT</kbd> <kbd>Cursor Up</kbd> / <kbd>Cursor Down</kbd>: Note height  will be changed by an octave
+- <kbd>CTRL</kbd> <kbd>ALT</kbd> <kbd>Cursor Up</kbd> / <kbd>Cursor Down</kbd>: The note height  will be changed by one halftone. Additionally, the tone will be played. 
+- <kbd>CTRL</kbd><kbd>Shift</kbd> <kbd>ALT</kbd> <kbd>Cursor Up</kbd> / <kbd>Cursor Down</kbd>: The note height will be changed by an octave. Additionally, the tone will be played.
 
 # Musical Key
 ## Adding/Reading the key
 You can add the key by clicking on the musical key icon and selecting the key. Usually the key of a song can be googled
 
-<img width="238" alt="image" src="https://github.com/user-attachments/assets/408047fb-d7a2-487f-abe8-dedb100e1fa2" />
+<img width="198" alt="image" src="https://github.com/user-attachments/assets/84b33bfb-36fd-4048-a4d3-b91da4e15fef" />
 
 Alternatively, you can let a third party program (e. g. "Virtual DJ") analyze the songs for their musical key, which usually will be written into the MP3 header of the song (for MP3s, this is the INITIALKEY-Tag). When you then open the song in Yass notes, that do not belong in a specific musical key, will be highlighted with an orange border.
 
