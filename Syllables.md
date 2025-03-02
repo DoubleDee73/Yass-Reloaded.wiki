@@ -1,5 +1,10 @@
-# Syllable Dictionary
-<img width="590" alt="image" src="https://github.com/user-attachments/assets/79c839cb-9721-4021-a9f6-90029708ce9e" />
+# Splitting Words into Syllables
+## TeX-Hyphenator
+Yass Reloaded comes with a built-in hyphenator, that can split words into syllables. Currently this works in English, Spanish, French, German, Italian, Portuguese, Polish and Swedish. If you're language is missing, you can request it via the GitHub issues
+
+## Syllable Dictionary
+As the TeX-Hyphenator splits words based on orthographic rules, rather than syllables that can be sung, it is recommended, that you install the syllable dictionaries, that come with [UltraStar-Creator](https://github.com/UltraStar-Deluxe/UltraStar-Creator).
+If installed, Yass Reloaded will try to find the dictionaries in the common install directories. Currently supported languages are English, Spanish, French, German, Italian, Portuguese, Polish and Swedish.
 
 - Language: Select the language of the syllable dictionary
 - Search Term: Enter a search term. All existing words that start with the search term will then be filtered. If the search term is preceded by an asterisk wildcard, all words that include the search term will be filtered
