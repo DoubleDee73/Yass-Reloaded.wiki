@@ -15,3 +15,12 @@ yt-dlp is a tool that downloads video and audio files from YouTube. You can down
     - Max. Resolution: Select the resolution of the video. yt-dlp will attempt to download the video with matching resolution, but never higher than the given resolution
 
 <img width="589" height="506" alt="image" src="https://github.com/user-attachments/assets/78dc19bf-7ce3-4b4b-8e92-d0e7fe40a5e2" />
+
+# Aubio
+Aubio is an audio processing tool which helps Yass Reloaded to determine the BPM auf audio in the Song Creation Wizard.
+You can download it from [here](https://aubio.org/download)
+
+## Installation
+- Follow the instructions from the download page
+- Open Yass Reloaded and open the preferences and navigate to Locations (Extras → Preferences → Library → Locations)
+  - Enter the path to the bin folder of your aubio installation
